@@ -1,0 +1,5 @@
+name: MinecraftPlugin
+version: '1.0-SNAPSHOT'
+main: orgexample.minecraftPlugin.MinecraftPlugin
+api-version: '1.21'
+description: My First Minecraft Plugin works on 1.21.4!
